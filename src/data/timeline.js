@@ -16,7 +16,7 @@ const timeline = [
     },
   
     {
-      year: "2025 - Aujourd'hui",
+      year: "2026 - Aujourd'hui",
       title: "Cisco Networking Academy",
       location: "en ligne 🟢",
       description:

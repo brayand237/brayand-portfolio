@@ -148,8 +148,26 @@ function ProjectDetails() {
 
                 <Download size={18} />
 
-                Télécharger le rapport complet
+                Télécharger le cahier de charge
+                
+              </a>
 
+              <a
+
+                href={project.labs}
+
+                target="_blank"
+
+                rel="noopener noreferrer"
+
+                className="inline-flex items-center gap-3 bg-blue-600 hover:bg-pink-600 text-white px-6 py-4 rounded-xl transition"
+
+              >
+
+                <Download size={18} />
+
+                Télécharger le fichier de configuration
+                
               </a>
 
             </div>

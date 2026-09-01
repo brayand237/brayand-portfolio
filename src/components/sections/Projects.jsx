@@ -113,6 +113,7 @@ function Projects() {
                     >
                       Voir le projet
                       <ArrowUpRight size={18} />
+                     
                     </Link>
                   ) : (
                     <span className="inline-flex items-center gap-2 text-gray-400 font-semibold cursor-not-allowed">

@@ -408,7 +408,7 @@ const projects = [
     description:
       "Conception et mise en œuvre d'une infrastructure réseau interconnectant plusieurs sites à l'aide d'un VPN site-to-site. Le laboratoire comprend la configuration des équipements Cisco, la sécurisation des communications entre les réseaux distants et la mise en place d'une solution de supervision avec Nagios.",
 
-    status: "terminé",
+    status: "en cour",
 
     technologies: [
       "GNS3",

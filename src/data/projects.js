@@ -393,22 +393,126 @@ const projects = [
   
     ]
   },
-  {
+  
+     {
     id: 3,
-    slug: "virtualbox-lab",
-    title: "Laboratoires VirtualBox",
-    category: "Laboratoire",
-    image: "/images/projects/virtualbox-lab.png",
-    description: "Création de laboratoires virtualisés sous VirtualBox.",
-    status: "encours", // ⏳ AJOUTÉ - Projet en cours
+
+    slug: "vpn-site-to-site-nagios",
+
+    title: "Mise en place d'un réseau sécurisé intersites avec VPN site-to-site et supervision Nagios",
+
+    category: "Laboratoire GNS3",
+
+    image: "/images/projects/gns3-vpn/architecture.PNG",
+
+    description:
+      "Conception et mise en œuvre d'une infrastructure réseau interconnectant plusieurs sites à l'aide d'un VPN site-to-site. Le laboratoire comprend la configuration des équipements Cisco, la sécurisation des communications entre les réseaux distants et la mise en place d'une solution de supervision avec Nagios.",
+
+    status: "terminé",
+
     technologies: [
-      "VirtualBox",
-      "Windows",
-      "Linux"
+      "GNS3",
+      "Cisco IOS",
+      "IPv4",
+      "Routage",
+      "VPN Site-to-Site",
+      "IPsec",
+      "Ubuntu Server",
+      "Windows Server 2012",
+      "Nagios",
+      "DHCP"
     ],
+
     documentation: "",
-    sections: []
+
+    sections: [
+
+      {
+        title: "Présentation du projet",
+
+        content:
+          "Ce laboratoire consiste à concevoir et déployer une infrastructure réseau composée de plusieurs sites interconnectés. L'objectif est de permettre la communication entre les réseaux distants tout en sécurisant les échanges à travers un VPN site-to-site. Le projet intègre également une solution de supervision réseau basée sur Nagios afin de surveiller les équipements et les services de l'infrastructure.",
+
+        galleries: [
+
+          {
+            title: "Architecture générale",
+
+            items: [
+
+              {
+                type: "image",
+
+                title: "Topologie réseau GNS3",
+
+                description:
+                  "Vue générale de l'infrastructure présentant les trois routeurs, les réseaux locaux, les liaisons interrouteurs et le tunnel VPN.",
+
+                image:
+                  "/images/projects/gns3-vpn/architectures.PNG"
+              }
+
+            ]
+
+          }
+
+        ]
+
+      },
+
+      {
+        title: "Architecture réseau",
+
+        content:
+          "L'infrastructure repose sur trois routeurs Cisco assurant l'interconnexion des différents réseaux locaux. Chaque site dispose de son propre plan d'adressage IPv4. Les routeurs sont reliés par des liaisons point à point permettant d'assurer la communication entre les différents segments de l'infrastructure.",
+
+        galleries: []
+
+      },
+
+      {
+        title: "Configuration du routage",
+
+        content:
+          "Configuration des interfaces des routeurs et mise en place du routage nécessaire pour assurer la communication entre les différents réseaux et permettre l'établissement du tunnel VPN.",
+
+        galleries: []
+
+      },
+
+      {
+        title: "Configuration du VPN site-to-site",
+
+        content:
+          "Mise en place d'un tunnel VPN IPsec entre les sites distants afin de sécuriser les communications échangées à travers l'infrastructure réseau.",
+
+        galleries: []
+
+      },
+
+      {
+        title: "Supervision avec Nagios",
+
+        content:
+          "Installation et configuration de Nagios sous Ubuntu pour assurer la supervision de l'infrastructure réseau. Cette partie porte sur la surveillance des équipements, la vérification de leur disponibilité et le suivi de l'état des services.",
+
+        galleries: []
+
+      },
+
+      {
+        title: "Tests et validation",
+
+        content:
+          "Réalisation de tests de connectivité entre les différents réseaux, vérification du fonctionnement du tunnel VPN et validation de la supervision des équipements avec Nagios.",
+
+        galleries: []
+
+      }
+
+    ]
+
   }
-];
+  ]
 
 export default projects;
